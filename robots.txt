@@ -1,0 +1,16 @@
+User-agent: *
+Allow: /
+
+# Utility, testing and low-value pages
+Disallow: /invite-testing/
+Disallow: /maintenance.html
+Disallow: /past-index.html
+Disallow: /thank-you.html
+Disallow: /404.html
+
+# App/internal files
+Disallow: /dashboard.html
+Disallow: /poll.html
+Disallow: /responses.json
+
+Sitemap: https://nekocode.in/sitemap.xml
