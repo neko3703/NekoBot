@@ -3,20 +3,76 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Neko Code - Your Ultimate Discord Bot</title>
-<meta name="description" content="Neko Code is a free, all-in-one Discord bot for moderation, tickets, games, an economy, welcome messages and security alerts. Add it to your server and let it handle the busywork.">
+<title>Neko Code – Free Discord Bot for Moderation, Tickets & Games</title>
+<meta name="description" content="Neko Code is a free all-in-one Discord bot with moderation, ticket system, games, economy, welcome messages and security alerts. Add it to your server in one click.">
+<link rel="canonical" href="https://nekocode.in/">
+<meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#faafba">
-<link rel="icon" href="./images/neko-code.png" type="image/webp">
+<link rel="icon" href="./images/neko-code.png" type="image/png">
+<link rel="apple-touch-icon" href="./images/neko-code.png">
+
+<!-- Open Graph -->
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Neko Code">
+<meta property="og:locale" content="en_US">
 <meta property="og:url" content="https://nekocode.in/">
-<meta property="og:title" content="Neko Code - Your Ultimate Discord Bot">
-<meta property="og:description" content="Neko Code is a free, all-in-one Discord bot for moderation, tickets, games, an economy, welcome messages and security alerts. Add it to your server and let it handle the busywork.">
-<meta property="og:image" content="https://cdn.discordapp.com/attachments/826750466485780492/1504829322048049202/image0.png?ex=6a086904&is=6a071784&hm=541c7eb2308f3b8cff78a6257a1e66ed2ab1c8f663fa9670ed3dc35e7e8573ec&">
-<meta property="twitter:card" content="summary_large_image">
-<meta property="twitter:url" content="https://nekocode.in/">
-<meta property="twitter:title" content="Neko Code - Your Ultimate Discord Bot">
-<meta property="twitter:description" content="Neko Code is a free, all-in-one Discord bot for moderation, tickets, games, an economy, welcome messages and security alerts. Add it to your server and let it handle the busywork.">
-<meta property="twitter:image" content="https://cdn.discordapp.com/attachments/826750466485780492/1392164575012454410/WfdJU8cQe8N4.png?ex=686e89cb&is=686d384b&hm=a77321edc9923969577df7eddd0797568ab7d47cbf4c78ae671b4fd09656da8d&">
+<meta property="og:title" content="Neko Code – Free Discord Bot for Moderation, Tickets & Games">
+<meta property="og:description" content="Free all-in-one Discord bot with moderation, tickets, games, economy, welcome messages and security alerts. Add it to your server today.">
+<!-- IMPORTANT: replace with an image hosted on your own site (1200x630). The old Discord CDN links expire. -->
+<meta property="og:image" content="https://nekocode.in/images/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Neko Code, a free all-in-one Discord bot">
+
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:url" content="https://nekocode.in/">
+<meta name="twitter:title" content="Neko Code – Free Discord Bot for Moderation, Tickets & Games">
+<meta name="twitter:description" content="Free all-in-one Discord bot with moderation, tickets, games, economy, welcome messages and security alerts.">
+<meta name="twitter:image" content="https://nekocode.in/images/og-image.png">
+<meta name="twitter:image:alt" content="Neko Code, a free all-in-one Discord bot">
+
+<!-- Structured data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://nekocode.in/#website",
+      "url": "https://nekocode.in/",
+      "name": "Neko Code",
+      "description": "Free all-in-one Discord bot for moderation, tickets, games, economy and security.",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://nekocode.in/#organization",
+      "name": "Neko Code",
+      "url": "https://nekocode.in/",
+      "logo": "https://nekocode.in/images/neko-code.png",
+      "sameAs": [
+        "https://github.com/Neko3703",
+        "https://www.youtube.com/@neko_code",
+        "https://x.com/NekoCode_",
+        "https://www.instagram.com/nekocode_"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://nekocode.in/#app",
+      "name": "Neko Code",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Discord",
+      "description": "Neko Code is a free Discord bot with moderation tools, a ticket system, mini-games, an economy system, welcome and goodbye messages, and token leak and ghost ping detection.",
+      "url": "https://nekocode.in/",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "publisher": { "@id": "https://nekocode.in/#organization" }
+    }
+  ]
+}
+</script>
+
 <script>try{if(localStorage.getItem("theme")==="light")document.documentElement.dataset.theme="light"}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -25,7 +81,7 @@
 :root{
   /* Dark theme (default): midnight plum + sakura. Change these to re-theme. */
   --bg:#0b0912; --panel:#110e1a; --panel2:#181426; --card:#1a1628;
-  --heading:#ffd3e4; --text:#f1ecf6; --soft:var(--soft); --muted:#a59db8; --line:#2e2742;
+  --heading:#ffd3e4; --text:#f1ecf6; --soft:#d6cde3; --muted:#a59db8; --line:#2e2742;
   --accent:#f4a3c4; --accent-hi:#ffd3e4; --accent-deep:#c2577f;
   --on-accent:#1a0a12;
   --header-bg:rgba(11,9,18,.88); --footer-bg:#07050c; --code-bg:#07050c; --cookie-bg:rgba(20,16,32,.9);
@@ -130,6 +186,12 @@ section{padding:5rem 0}
 .panel.on{display:block}
 .panel b{color:var(--accent-hi);font-weight:600}.panel span{color:var(--muted)}
 
+/* FAQ */
+.faq{max-width:48rem;margin:0 auto;text-align:left}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:1rem;padding:1rem 1.25rem;margin-bottom:.8rem}
+.faq summary{cursor:pointer;font:700 1.05rem var(--head);color:var(--text)}
+.faq details p{margin-top:.7rem;color:var(--soft)}
+
 /* Footer */
 footer{background:var(--footer-bg);color:var(--muted);padding:3rem 0 2rem}
 .fcols{display:flex;flex-wrap:wrap;justify-content:center;gap:3rem;margin-top:1.5rem;text-align:left}
@@ -181,20 +243,20 @@ body.lock{overflow:hidden}
 <div class="overlay" id="overlay"></div>
 <aside class="side" id="side" aria-label="Menu" aria-hidden="true">
   <div class="side-top">
-    <span class="side-brand"><img src="./images/neko-code.png" alt="">Neko Code</span>
+    <span class="side-brand"><img src="./images/neko-code.png" alt="" width="30" height="30">Neko Code</span>
     <button class="side-close" id="close" aria-label="Close menu"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 5l12 12M17 5L5 17"/></svg></button>
   </div>
   <div class="side-body">
     <nav aria-label="Mobile">
       <div class="side-label" style="--i:0">On this page</div>
-      <a href="#about" class="" style="--i:1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>About</a><a href="#features" class="" style="--i:2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.5 5.5L20 9l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-.5z"/></svg>Features</a><a href="#commands" class="" style="--i:3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17l6-6-6-6M12 19h8"/></svg>Commands</a><a href="#support" class="" style="--i:4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 20v-2a4 4 0 00-4-4H7a4 4 0 00-4 4v2M10 10a4 4 0 100-8 4 4 0 000 8zM21 20v-2a4 4 0 00-3-3.9M15 2.1a4 4 0 010 7.800"/></svg>Community</a>
+      <a href="#about" class="" style="--i:1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>About</a><a href="#features" class="" style="--i:2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.5 5.5L20 9l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-.5z"/></svg>Features</a><a href="#commands" class="" style="--i:3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17l6-6-6-6M12 19h8"/></svg>Commands</a><a href="#faq" class="" style="--i:4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.500 9a2.500 2.500 0 115 0c0 1.500-2.500 2-2.500 4M12 17h.01"/></svg>FAQ</a><a href="#support" class="" style="--i:5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 20v-2a4 4 0 00-4-4H7a4 4 0 00-4 4v2M10 10a4 4 0 100-8 4 4 0 000 8zM21 20v-2a4 4 0 00-3-3.9M15 2.1a4 4 0 010 7.800"/></svg>Community</a>
       <hr>
-      <div class="side-label" style="--i:5">Resources</div>
-      <a href="https://docs.nekocode.in/" class="ext" style="--i:6" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h12a4 4 0 014 4v12H8a4 4 0 01-4-4zM8 8h8M8 12h6"/></svg>Docs</a><a href="https://nekocode.instatus.com/" class="ext" style="--i:7" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg>Status</a><a href="https://nekocode.in/aboutme" class="ext" style="--i:8" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0116 0"/></svg>About me</a><a href="https://nekocode.in/support-me" class="ext" style="--i:9" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-5-8-11a4.5 4.5 0 018-2.500A4.5 4.5 0 0120 10c0 6-8 11-8 11z"/></svg>Support me</a>
+      <div class="side-label" style="--i:6">Resources</div>
+      <a href="https://docs.nekocode.in/" class="ext" style="--i:7" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h12a4 4 0 014 4v12H8a4 4 0 01-4-4zM8 8h8M8 12h6"/></svg>Docs</a><a href="https://nekocode.instatus.com/" class="ext" style="--i:8" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg>Status</a><a href="https://nekocode.in/aboutme" class="ext" style="--i:9" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0116 0"/></svg>About me</a><a href="https://nekocode.in/support-me" class="ext" style="--i:10" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-5-8-11a4.5 4.5 0 018-2.500A4.5 4.5 0 0120 10c0 6-8 11-8 11z"/></svg>Support me</a>
     </nav>
   </div>
   <div class="side-foot">
-    <a class="btn" href="https://nekocode.in/invite" target="_blank" rel="noopener">Invite Neko Code</a>
+    <a class="btn" href="https://nekocode.in/invite" target="_blank" rel="noopener">Add Neko Code to Discord</a>
     <a class="btn outline" href="https://nekocode.in/discord" target="_blank" rel="noopener">Join our Discord</a>
     <div class="socials">
       <a href="https://github.com/Neko3703" target="_blank" rel="noopener">GitHub</a>
@@ -207,11 +269,12 @@ body.lock{overflow:hidden}
 
 <header>
   <div class="container nav">
-    <a class="brand" href="https://nekocode.in"><img src="./images/neko-code.png" alt="">Neko Code</a>
+    <a class="brand" href="https://nekocode.in/" aria-label="Neko Code home"><img src="./images/neko-code.png" alt="" width="26" height="26">Neko Code</a>
     <nav class="links" aria-label="Main">
       <a href="#about">About</a>
       <a href="#features">Features</a>
       <a href="#commands">Commands</a>
+      <a href="#faq">FAQ</a>
       <span class="sep" aria-hidden="true"></span>
       <a class="ext" href="https://docs.nekocode.in/" target="_blank" rel="noopener">Docs</a>
       <a class="ext" href="https://nekocode.instatus.com/" target="_blank" rel="noopener">Status</a>
@@ -227,21 +290,21 @@ body.lock{overflow:hidden}
 <main>
 <section class="hero" style="padding:0">
   <div class="hero-in">
-    <h1 aria-label="Neko Code: Your Ultimate Discord Bot"><span class="pre" id="pre">Neko Code:</span> <span class="grad" id="typed">Your Ultimate Discord Bot</span><span class="caret" aria-hidden="true"></span></h1>
-    <p>Keep your community safe, active and entertained with one free bot: moderation, tickets, games, an economy and smart security.</p>
+    <h1 aria-label="Neko Code: The Free All-in-One Discord Bot"><span class="pre" id="pre">Neko Code:</span> <span class="grad" id="typed">The Free All-in-One Discord Bot</span><span class="caret" aria-hidden="true"></span></h1>
+    <p>Keep your Discord server safe, active and entertained with one free bot: moderation, ticket system, games, economy and smart security.</p>
     <div class="cta">
-      <a class="btn" href="https://nekocode.in/invite" target="_blank" rel="noopener"><svg fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 5a1 1 0 011 1v3h3a1 1 0 110 2h-3v3a1 1 0 11-2 0v-3H6a1 1 0 110-2h3V6a1 1 0 011-1z" clip-rule="evenodd"/></svg>Invite Neko Code</a>
-      <a class="btn outline" href="#features">Learn More</a>
+      <a class="btn" href="https://nekocode.in/invite" target="_blank" rel="noopener"><svg fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path fill-rule="evenodd" d="M10 5a1 1 0 011 1v3h3a1 1 0 110 2h-3v3a1 1 0 11-2 0v-3H6a1 1 0 110-2h3V6a1 1 0 011-1z" clip-rule="evenodd"/></svg>Add Neko Code to Discord</a>
+      <a class="btn outline" href="#features">Explore Features</a>
     </div>
   </div>
 </section>
 
 <section id="about" class="dark center">
   <div class="container">
-    <h2 class="sec-title">About Neko Code</h2>
+    <h2 class="sec-title">About Neko Code, the Free Discord Bot</h2>
     <div class="prose">
-      <p>Neko Code is a free to use Discord app designed to enhance your Discord server experience with a wide range of features. From powerful moderation tools to engaging fun commands and essential utility functions, Neko Code aims to be an all-in-one solution for server management and community engagement.</p>
-      <p>Our goal is to provide a stable, user-friendly, and constantly evolving bot that meets the diverse needs of various Discord communities. We are committed to regular updates, incorporating user feedback, and ensuring the bot runs smoothly 24/7.</p>
+      <p>Neko Code is a free to use Discord bot designed to enhance your Discord server experience with a wide range of features. From powerful moderation tools to engaging fun commands and essential utility functions, Neko Code aims to be an all-in-one solution for Discord server management and community engagement.</p>
+      <p>Our goal is to provide a stable, user-friendly, and constantly evolving Discord bot that meets the diverse needs of various communities. We are committed to regular updates, incorporating user feedback, and ensuring the bot runs smoothly 24/7.</p>
       <p>Join our vibrant community and support server if you have any questions, suggestions, or just want to connect with other Neko Code users!</p>
     </div>
   </div>
@@ -260,21 +323,21 @@ body.lock{overflow:hidden}
 
 <section id="features" class="mid">
   <div class="container">
-    <h2 class="sec-title">Key Features</h2>
+    <h2 class="sec-title">Key Features of the Neko Code Discord Bot</h2>
     <div class="grid g3">
-      <div class="card"><div class="icon"><svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg></div><h3>Moderation</h3><p>Keep your server clean and orderly with powerful moderation commands like kick, ban, mute, warn, and more.</p></div>
-      <div class="card"><div class="icon"><svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 00-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 005.4-5.4l-2.5 2.5-2.5-.5-.5-2.5z"/></svg></div><h3>Utilities</h3><p>Handy tools for everyday server tasks, including user info, server info, avatar lookup, ticketing system and role management.</p></div>
-      <div class="card"><div class="icon"><svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="11" rx="5"/><path d="M7 10v5M4.5 12.5h5M16 11h.01M18.5 14h.01"/></svg></div><h3>Fun &amp; Games</h3><p>Engage your community with entertaining commands, mini-games, and interactive elements to keep the fun going.</p></div>
-      <div class="card"><div class="icon"><svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M14.5 9a3 3 0 00-5 1.5c0 3 5 1.5 5 4.5a3 3 0 01-5 1.5M12 6v2M12 16v2"/></svg></div><h3>Economy System</h3><p>Participate in a server-wide economy with various ways to earn and spend virtual currency, adding a new layer of interaction.</p></div>
-      <div class="card"><div class="icon"><svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M21 12a8 8 0 01-11.6 7.1L4 20l1-4.600A8 8 0 1121 12z"/></svg></div><h3>Automated Messages</h3><p>Automate welcome and goodbye messages for new and leaving members, ensuring a warm and organized server environment.</p></div>
-      <div class="card"><div class="icon"><svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-5-5"/></svg></div><h3>Advanced Detectors</h3><p>Utilize intelligent detectors for token leaks and ghost pings, enhancing server security and transparency.</p></div>
+      <div class="card"><div class="icon"><svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg></div><h3>Discord Moderation Bot</h3><p>Keep your server clean and orderly with powerful moderation commands like kick, ban, mute, warn, and more.</p></div>
+      <div class="card"><div class="icon"><svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a4 4 0 00-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 005.4-5.4l-2.5 2.5-2.5-.5-.5-2.5z"/></svg></div><h3>Utilities & Ticket System</h3><p>Handy tools for everyday server tasks, including user info, server info, avatar lookup, a Discord ticket system and role management.</p></div>
+      <div class="card"><div class="icon"><svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="7" width="20" height="11" rx="5"/><path d="M7 10v5M4.5 12.5h5M16 11h.01M18.5 14h.01"/></svg></div><h3>Fun & Games</h3><p>Engage your community with entertaining commands, mini-games, and interactive elements to keep the fun going.</p></div>
+      <div class="card"><div class="icon"><svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M14.5 9a3 3 0 00-5 1.5c0 3 5 1.5 5 4.5a3 3 0 01-5 1.5M12 6v2M12 16v2"/></svg></div><h3>Discord Economy System</h3><p>Participate in a server-wide economy with various ways to earn and spend virtual currency, adding a new layer of interaction.</p></div>
+      <div class="card"><div class="icon"><svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 01-11.6 7.1L4 20l1-4.600A8 8 0 1121 12z"/></svg></div><h3>Welcome & Goodbye Messages</h3><p>Automate welcome and goodbye messages for new and leaving members, ensuring a warm and organized server environment.</p></div>
+      <div class="card"><div class="icon"><svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-5-5"/></svg></div><h3>Security Detectors</h3><p>Utilize intelligent detectors for token leaks and ghost pings, enhancing Discord server security and transparency.</p></div>
     </div>
   </div>
 </section>
 
 <section id="commands" class="dark center">
   <div class="container">
-    <h2 class="sec-title">Explore Commands</h2>
+    <h2 class="sec-title">Discord Bot Commands: Slash & Prefix</h2>
     <p class="prose" style="margin-bottom:2rem">Neko Code offers a comprehensive suite of commands, available as both modern slash commands and traditional prefix commands. Dive into our detailed documentation to discover every command and its usage.</p>
     <div class="tabs" role="tablist">
       <button class="tab" role="tab" aria-selected="true" data-p="p1">Moderation</button>
@@ -286,18 +349,31 @@ body.lock{overflow:hidden}
   </div>
 </section>
 
-<section id="support" class="mid center">
+<section id="faq" class="mid">
   <div class="container">
-    <h2 class="sec-title">Need Help? Join Our Community!</h2>
+    <h2 class="sec-title">Neko Code FAQ</h2>
+    <div class="faq">
+      <details><summary>What is Neko Code?</summary><p>Neko Code is a free, all-in-one Discord bot that combines moderation tools, a ticket system, mini-games, an economy system, welcome messages and security detectors in one bot.</p></details>
+      <details><summary>Is Neko Code free?</summary><p>Yes. Neko Code is free to add to your Discord server and use.</p></details>
+      <details><summary>How do I add Neko Code to my Discord server?</summary><p>Click “Add Neko Code to Discord”, choose your server, and approve the permissions. You need the Manage Server permission on that server.</p></details>
+      <details><summary>Does Neko Code support slash commands?</summary><p>Yes. Neko Code supports both slash commands and traditional prefix commands. See the documentation for the full list.</p></details>
+      <details><summary>Can Neko Code moderate my server?</summary><p>Yes. It includes kick, ban, mute and warn commands, plus detectors for token leaks and ghost pings to help keep your community safe.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="support" class="dark center">
+  <div class="container">
+    <h2 class="sec-title">Need Help? Join the Neko Code Discord Community</h2>
     <p class="prose" style="margin-bottom:2rem">If you have any questions, need assistance, or want to suggest new features, our friendly support team and community are here to help. Join our official Discord server today!</p>
-    <a class="btn" href="https://nekocode.in/discord" target="_blank" rel="noopener"><svg fill="currentColor" viewBox="0 0 20 20"><path d="M10.394 2.08a1 1 0 01-.788 0L.245 5.503a1 1 0 00.358 1.83l.297.086A1 1 0 001 7v6a1 1 0 001 1h16a1 1 0 001-1V7a1 1 0 00-.09.417l-.297-.086a1 1 0 00-.358-1.83L10.394 2.08zM10 16a6 6 0 100-12 6 6 0 000 12z" clip-rule="evenodd" fill-rule="evenodd"/></svg>Join Our Discord Server</a>
+    <a class="btn" href="https://nekocode.in/discord" target="_blank" rel="noopener"><svg fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M10.394 2.08a1 1 0 01-.788 0L.245 5.503a1 1 0 00.358 1.83l.297.086A1 1 0 001 7v6a1 1 0 001 1h16a1 1 0 001-1V7a1 1 0 00-.09.417l-.297-.086a1 1 0 00-.358-1.83L10.394 2.08zM10 16a6 6 0 100-12 6 6 0 000 12z" clip-rule="evenodd" fill-rule="evenodd"/></svg>Join Our Discord Server</a>
   </div>
 </section>
 </main>
 
 <footer>
   <div class="container">
-    <p class="copy">&copy; 2025 Neko Code. All rights reserved.</p>
+    <p class="copy">&copy; 2026 Neko Code. All rights reserved.</p>
     <div class="fcols">
       <div><h4>Important Links</h4><ul>
         <li><a href="https://nekocode.in/discord" target="_blank" rel="noopener">Discord Server</a></li>
@@ -309,13 +385,13 @@ body.lock{overflow:hidden}
       <div><h4>Legal</h4><ul>
         <li><a href="https://nekocode.in/privacy-policy" target="_blank" rel="noopener">Privacy Policy</a></li>
         <li><a href="https://nekocode.in/terms-of-service" target="_blank" rel="noopener">Terms of Service</a></li>
-        <li><a href="https://nekocode.in/cancellations-and-refund-policy" target="_blank" rel="noopener">Cancellation &amp; Refund Policy</a></li></ul></div>
+        <li><a href="https://nekocode.in/cancellations-and-refund-policy" target="_blank" rel="noopener">Cancellation & Refund Policy</a></li></ul></div>
     </div>
   </div>
 </footer>
 
 <button id="top" title="Go to top" aria-label="Go to top">↑</button>
-<a class="btn" id="contactUsBtn" href="https://nekocode.in/contact-us" target="_blank" rel="noopener"><svg fill="currentColor" viewBox="0 0 20 20"><path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884zM18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"/></svg>Contact Us</a>
+<a class="btn" id="contactUsBtn" href="https://nekocode.in/contact-us" target="_blank" rel="noopener"><svg fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884zM18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"/></svg>Contact Us</a>
 
 <div id="cookie" class="cookie" role="dialog" aria-label="Cookie notice">
   🍪 We use cookies to improve performance, analyze traffic, and enhance your experience.
@@ -338,7 +414,7 @@ document.querySelectorAll(".tab").forEach(t=>t.onclick=()=>{
 });
 addEventListener("scroll",()=>{$("#top").style.display=scrollY>200?"block":"none"});
 const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)document.querySelectorAll(".links a[href^='#'],.side nav a[href^='#']").forEach(a=>a.classList.toggle("active",a.getAttribute("href")==="#"+e.target.id))}),{rootMargin:"-40% 0px -55% 0px"});
-["about","features","commands","support"].forEach(i=>spy.observe($("#"+i)));
+["about","features","commands","faq","support"].forEach(i=>spy.observe($("#"+i)));
 $("#top").onclick=()=>scrollTo({top:0,behavior:"smooth"});
 
 /* ===== Dark / light mode ===== */
@@ -377,7 +453,7 @@ Object.entries(STATS).forEach(([k,c])=>{
 });
 
 /* ===== HERO TITLE: edit the rotating phrases here ===== */
-const PHRASES=["Your Ultimate Discord Bot","Moderation Made Effortless","Fun Games & Server Economy","Security That Never Sleeps"];
+const PHRASES=["The Free All-in-One Discord Bot","Discord Moderation Made Effortless","Fun Games & Server Economy","Security That Never Sleeps"];
 (()=>{
   const pre=$("#pre"),out=$("#typed");if(!pre||!out||matchMedia("(prefers-reduced-motion:reduce)").matches)return;
   const PRE="Neko Code:",TYPE=60,ERASE=30,HOLD=2200,GAP=400;
